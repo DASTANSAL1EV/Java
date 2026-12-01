@@ -1,7 +1,5 @@
 package day04;
 
-import java.util.Arrays;
-
 //public class PracticeMassive {
 //    public static void main(String[] args) {
 //        int[] numbers = {5, 3, 8, 1, 9, 2};

@@ -1,7 +1,5 @@
 package day04;
 
-import java.util.Arrays;
-
 public class Massive {
     public static void main(String[] args) {
 //        int[] numbers = {10, 20, 30, 40, 50}; //вариант первый
